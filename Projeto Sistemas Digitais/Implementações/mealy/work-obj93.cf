@@ -1,0 +1,7 @@
+v 4
+file . "mealy_tb.vhd" "5795a16932501fa080511f55496d3177037ac8d3" "20250812010249.811":
+  entity mealy_tb at 1( 0) + 0 on 13;
+  architecture sim of mealy_tb at 7( 84) + 0 on 14;
+file . "mealy.vhd" "f4e7afbe58cebb689373d2de115fd6019aa7f38e" "20250812010249.757":
+  entity seq_rec at 1( 0) + 0 on 11;
+  architecture process_3 of seq_rec at 13( 278) + 0 on 12;
